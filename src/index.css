@@ -1,0 +1,17 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Make body take full screen */
+body {
+  width: 100vw;
+  height: 100vh;
+  background: #0f172a; /* Dark theme background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: system-ui, sans-serif;
+}

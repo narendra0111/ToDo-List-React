@@ -1,0 +1,205 @@
+/* Make the whole page center the app */
+.app {
+  width: 50vw;
+  min-height: 50vh;   /* starts as half page, can grow bigger */
+  /* height: 50vh;  ❌ remove this line if you have it */
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(30, 41, 59, 0.4);
+  border-radius: 20px;
+  border: 1px solid #1e293b;
+  backdrop-filter: blur(8px);
+  box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+
+  animation: fadeIn 0.4s ease-in-out;
+
+}
+
+.clear-btn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #e11d48;
+  color: white;
+  font-size: 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.clear-btn:hover {
+  background: #be123c;
+  transform: translateY(-1px);
+}
+
+.clear-btn:active {
+  transform: translateY(0);
+}
+
+
+
+/* Card container */
+.todo-card {
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Title */
+.title {
+  margin: 0 0 16px 0;
+  text-align: center;
+  color: #e5e7eb;
+  font-size: 24px;
+  letter-spacing: 0.03em;
+}
+
+/* Input row */
+.input-row {
+  display: flex;
+  gap: 8px;
+}
+
+/* Text input */
+.task-input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #4b5563;
+  background: #020617;
+  color: #e5e7eb;
+  font-size: 14px;
+  outline: none;
+}
+
+.task-input::placeholder {
+  color: #6b7280;
+}
+
+.task-input:focus {
+  border-color: #22c55e;
+  box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.4);
+}
+
+/* Add button */
+.add-btn {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: none;
+  background: #22c55e;
+  color: #022c22;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background 0.1s ease;
+}
+
+.add-btn:hover {
+  background: #16a34a;
+  box-shadow: 0 4px 10px rgba(22, 163, 74, 0.4);
+  transform: translateY(-1px);
+}
+
+.add-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Empty state text */
+.empty-state {
+  margin-top: 16px;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+/* Task list container */
+.task-list {
+  list-style: none;
+  margin: 16px 0 0 0;
+  padding: 0;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+/* Each task item */
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  background: #020617;
+  border: 1px solid #1f2937;
+}
+
+/* Left side of the task */
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Checkbox styling (simple) */
+.task-checkbox {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* Task text */
+.task-text {
+  font-size: 14px;
+  color: #e5e7eb;
+}
+
+/* Completed task */
+.task-text-completed {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+/* Delete button */
+.delete-btn {
+  border: none;
+  background: #ef4444;
+  color: white;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.1s ease, transform 0.1s ease;
+}
+
+.delete-btn:hover {
+  background: #b91c1c;
+  transform: translateY(-1px);
+}
+
+.delete-btn:active {
+  transform: translateY(0);
+}
+
+@keyframes fadeIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .app {
+    width: 90vw;
+    height: 70vh;
+  }
+}
